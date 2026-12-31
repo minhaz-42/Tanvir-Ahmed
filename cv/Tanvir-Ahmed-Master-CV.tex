@@ -56,6 +56,7 @@
   \href{mailto:tanvir.ahmed32@northsouth.edu}{tanvir.ahmed32@northsouth.edu} \,|\,
   \href{tel:+8801841449894}{+880 1841 449894}\\[2pt]
   \href{https://github.com/minhaz-42}{GitHub} \,|\,
+  \href{https://scholar.google.com/citations?user=4sXFBvAAAAAJ}{Google Scholar} \,|\,
   \href{https://www.linkedin.com/in/tanvir-ahmed-ml/}{LinkedIn} \,|\,
   \href{https://minhaz-42.github.io/Tanvir-Ahmed/}{minhaz-42.github.io/Tanvir-Ahmed}
 \end{center}
@@ -64,11 +65,13 @@
 
 \vspace{6pt}
 \noindent
-I am a Computer Science and Engineering graduate of North South University, working on
-multimodal machine learning: which inputs actually need an expensive model, and when a model should
-say that it does not know. One accepted paper, six more under review, and three months as a
-research assistant at the NSU Trimodal AI Lab. Alongside the research I build full-stack systems,
-and I have spent time on quantum machine learning and on inference for microcontrollers.
+Computer Science and Engineering graduate (North South University, 2026) working on efficient and
+reliable multimodal machine learning: which inputs actually need an expensive model, what a frozen
+representation can be made to read out without labels, and when a model should say that it does not
+know. Author of two single-author papers published in 2026, at AKBC (EMNLP 2026) and UniReps 2026,
+with six more under review, and three months as a research assistant at the NSU Trimodal AI Lab.
+Alongside research, builds full-stack systems, and has worked on quantum machine learning and on
+inference for microcontrollers.
 
 %----------------------------- RESEARCH INTERESTS ------------------------------
 \section{Research Interests}
@@ -79,7 +82,7 @@ and I have spent time on quantum machine learning and on inference for microcont
   \item Calibration, abstention and uncertainty
   \item Agentic systems
   \item Quantum machine learning
-  \item Explainable AI
+  \item Interpretability and representations
   \item Edge and embedded machine learning
   \item Full-stack system architecture
 \end{itemize}
@@ -111,15 +114,32 @@ North South University, Dhaka, Bangladesh. Contract, on-site, academic research.
 %-------------------------------- PUBLICATIONS ---------------------------------
 \section{Publications}
 
-\entry{Closed-Book Knowledge Base Construction with Calibrated Abstention and Numeric Self-Consistency}{Accepted}
-Tanvir Ahmed. \textit{LM-KBC 2026 shared task (5th edition), Automated Knowledge Base Construction
-(AKBC) at EMNLP 2026.}
+\entry{Closed-Book Knowledge Base Construction with Calibrated Abstention and Numeric Self-Consistency}{Published}
+Tanvir Ahmed. \textit{Proceedings of the 11th Workshop on Automated Knowledge Base Construction
+(AKBC 2026), LM-KBC 2026 shared task (5th edition), at EMNLP 2026, Budapest}, pp.~417--426.
 \begin{itemize}
   \item Set-valued knowledge base construction with an open-weight model of at most 32B parameters,
     no retrieval and no fine-tuning. Deciding \textit{when to answer} is treated as a first-class
     decision, and the system beats the official baseline on five of the six relations.
 \end{itemize}
-\code{\href{https://github.com/minhaz-42/lm-kbc-2026}{github.com/minhaz-42/lm-kbc-2026}}
+\links{Paper: \href{https://aclanthology.org/2026.akbc-1.29/}{aclanthology.org/2026.akbc-1.29} $\cdot$
+Code: \href{https://github.com/minhaz-42/lm-kbc-2026}{github.com/minhaz-42/lm-kbc-2026}}
+\gap
+
+\entry{Latent Instruments: Label-Free Construction of Law-Defined Observables in Frozen Representations}{Published}
+Tanvir Ahmed. \textit{UniReps 2026: 4th Workshop on Unifying Representations in Neural Models,
+extended abstract track, Paris.}
+\begin{itemize}
+  \item Builds a new readable quantity from a frozen model's features with no labels, specified by how
+    it must transform (chirality flips sign under mirroring and survives rotation), through a
+    closed-form generalised eigenproblem whose spectrum reports whether a linear readout is absent,
+    identified or under-determined.
+  \item Recovers chirality at 99.9\% from 8,192 unlabeled scenes, against 84\% for a supervised MLP
+    with 4,000 labels, and reaches 96 to 99\% of the supervised ceiling on frozen DINOv2, CLIP and
+    SigLIP features; the same algebra audits supervised probes on vision-language models.
+\end{itemize}
+\tech{DINOv2, CLIP, SigLIP, vision-language models, representation probing}
+\links{Paper: \href{https://openreview.net/forum?id=UcxYJSYQ1Z}{openreview.net/forum?id=UcxYJSYQ1Z}}
 \gap
 
 \entry{SoundSentry: A Low-Cost Edge-AI Acoustic Event Detection and Direction-Finding System on STM32}{Under review}
